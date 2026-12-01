@@ -1,0 +1,86 @@
+all: true
+dir: "{{.InterfaceDir}}"
+include-auto-generated: false
+log-level: info
+outpkg: mocks
+recursive: false
+structname: "Mock{{.InterfaceName}}"
+packages:
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/access/repository:
+    config:
+      dir: internal/modules/access/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/access/usecase:
+    config:
+      dir: internal/modules/access/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/user/repository:
+    config:
+      dir: internal/modules/user/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/user/usecase:
+    config:
+      dir: internal/modules/user/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/role/repository:
+    config:
+      dir: internal/modules/role/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/role/usecase:
+    config:
+      dir: internal/modules/role/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/permission/usecase:
+    config:
+      dir: internal/modules/permission/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/project/repository:
+    config:
+      dir: internal/modules/project/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/project/usecase:
+    config:
+      dir: internal/modules/project/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/auth/repository:
+    config:
+      dir: internal/modules/auth/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/auth/usecase:
+    config:
+      dir: internal/modules/auth/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/organization/repository:
+    config:
+      dir: internal/modules/organization/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/organization/usecase:
+    config:
+      dir: internal/modules/organization/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/audit/repository:
+    config:
+      dir: internal/modules/audit/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/audit/usecase:
+    config:
+      dir: internal/modules/audit/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/api_key/repository:
+    config:
+      dir: internal/modules/api_key/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/api_key/usecase:
+    config:
+      dir: internal/modules/api_key/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/webhook/repository:
+    config:
+      dir: internal/modules/webhook/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/modules/webhook/usecase:
+    config:
+      dir: internal/modules/webhook/test/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/pkg/sso:
+    interfaces:
+      Provider:
+        config:
+          dir: internal/modules/auth/test/mocks
+          structname: MockSSOProvider
+  github.com/Roisfaozi/go-clean-boilerplate/pkg/storage:
+    config:
+      dir: pkg/storage/mocks
+  github.com/Roisfaozi/go-clean-boilerplate/internal/worker:
+    config:
+      dir: internal/mocking
+      outpkg: mocking
+  github.com/Roisfaozi/go-clean-boilerplate/pkg/tx:
+    config:
+      dir: internal/mocking
+      outpkg: mocking
+  github.com/Roisfaozi/go-clean-boilerplate/pkg/ws:
+    config:
+      dir: internal/mocking
+      outpkg: mocking

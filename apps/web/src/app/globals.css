@@ -1,0 +1,35 @@
+@import "@casbin/ui/globals.css";
+@source "../../../../packages/ui/src";
+
+/* Custom Components & Utilities specific to apps/web */
+@layer components {
+	.hyper-grid-table {
+		@apply w-full border-collapse text-left;
+	}
+
+	.hyper-grid-table tr {
+		@apply border-border border-b transition-colors;
+	}
+
+	.dark .hyper-grid-table tr:nth-child(odd) {
+		background-color: rgba(15, 23, 42, 0.5);
+	}
+
+	.dark .hyper-grid-table tr:hover {
+		background-color: rgba(99, 102, 241, 0.1);
+	}
+
+	.dark .hyper-grid-table tr[data-state="selected"] {
+		background-color: rgba(99, 102, 241, 0.2);
+		@apply border-primary border-l-2;
+	}
+
+	.card-glass-dark {
+		@apply border border-slate-800 bg-slate-900 ring-1 shadow-none ring-white/10 ring-inset;
+	}
+
+	/* Density Dependent Height Utility */
+	.h-dynamic {
+		height: var(--input-height);
+	}
+}
